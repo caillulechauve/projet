@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify Recode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="logo">Spotify</div>
+        <nav>
+          <a class="nav-item active" href="#">Accueil</a>
+          <a class="nav-item" href="#">Rechercher</a>
+          <a class="nav-item" href="#">Bibliothèque</a>
+        </nav>
+
+        <section class="playlist-panel">
+          <button class="create-playlist">+ Créer une playlist</button>
+          <ul class="playlist-list">
+            <li>Mes titres likés</li>
+            <li>Découvertes de la semaine</li>
+            <li>Focus Nocturne</li>
+            <li>Top Hits 2026</li>
+            <li>Rap FR</li>
+            <li>Vibes Chill</li>
+            <li>Workout Max</li>
+          </ul>
+        </section>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <div class="controls">
+            <button aria-label="Retour">◀</button>
+            <button aria-label="Avancer">▶</button>
+          </div>
+          <div class="user">Compte Premium</div>
+        </header>
+
+        <section class="hero">
+          <h1>Bonsoir</h1>
+          <div class="quick-grid">
+            <article class="quick-card"><span>🔥</span> Daily Mix 1</article>
+            <article class="quick-card"><span>🎧</span> Chill House</article>
+            <article class="quick-card"><span>🖤</span> Lo-fi Deep</article>
+            <article class="quick-card"><span>⚡</span> Motivation</article>
+            <article class="quick-card"><span>🎤</span> Rap Français</article>
+            <article class="quick-card"><span>🌙</span> Nuit Électro</article>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Récemment écouté</h2>
+          <div class="card-row">
+            <article class="music-card">
+              <div class="cover gradient-1"></div>
+              <h3>After Hours</h3>
+              <p>The Weeknd</p>
+            </article>
+            <article class="music-card">
+              <div class="cover gradient-2"></div>
+              <h3>Néon Dreams</h3>
+              <p>Playlist Spotify</p>
+            </article>
+            <article class="music-card">
+              <div class="cover gradient-3"></div>
+              <h3>French Touch</h3>
+              <p>Daft Punk, Justice</p>
+            </article>
+            <article class="music-card">
+              <div class="cover gradient-4"></div>
+              <h3>City Drive</h3>
+              <p>Synthwave Essentials</p>
+            </article>
+            <article class="music-card">
+              <div class="cover gradient-5"></div>
+              <h3>Relax & Focus</h3>
+              <p>Lofi Girl, Jinsang</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Créé pour toi</h2>
+          <div class="card-row">
+            <article class="music-card">
+              <div class="cover gradient-6"></div>
+              <h3>Mix Énergie</h3>
+              <p>Électro, Pop, Rap</p>
+            </article>
+            <article class="music-card">
+              <div class="cover gradient-7"></div>
+              <h3>Mix Détente</h3>
+              <p>Chill, Lo-fi, Ambient</p>
+            </article>
+            <article class="music-card">
+              <div class="cover gradient-8"></div>
+              <h3>Mix Road Trip</h3>
+              <p>Rock & Indie</p>
+            </article>
+            <article class="music-card">
+              <div class="cover gradient-9"></div>
+              <h3>Mix Nostalgie</h3>
+              <p>Hits 2010</p>
+            </article>
+            <article class="music-card">
+              <div class="cover gradient-10"></div>
+              <h3>Mix Instrumental</h3>
+              <p>Focus intense</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="player">
+      <div class="current-track">
+        <div class="mini-cover"></div>
+        <div>
+          <strong>Midnight City</strong>
+          <p>M83</p>
+        </div>
+      </div>
+
+      <div class="player-controls">
+        <div class="btn-row">
+          <button>⤮</button>
+          <button>⏮</button>
+          <button class="play">▶</button>
+          <button>⏭</button>
+          <button>🔁</button>
+        </div>
+        <div class="progress">
+          <span>1:24</span>
+          <div class="bar"><div class="bar-fill"></div></div>
+          <span>3:54</span>
+        </div>
+      </div>
+
+      <div class="volume">
+        <span>🔉</span>
+        <div class="bar"><div class="bar-fill volume-fill"></div></div>
+      </div>
+    </footer>
+  </body>
+</html>
